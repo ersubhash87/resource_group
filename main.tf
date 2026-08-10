@@ -4,6 +4,6 @@ resource "azurerm_resource_group" "rg-Dev" {
 
   tags = {
     environment = "test"
-    project     = "terraformserg"
+    project     = "terraform"
   }
 }
